@@ -1,6 +1,6 @@
 execute if score afr AC_time matches 1.. run function ac:base/border/main
 
-execute if score afr AC_time matches 12200 as @a at @s run playsound minecraft:ac.jingles.cd-buildup2 record @s ~ ~ ~
+execute if score afr AC_time matches 12220 as @a at @s run playsound minecraft:ac.jingles.cd-buildup2 record @s ~ ~ ~
 execute if score afr AC_time matches 12060 if score lang AC_lang matches 0 run tellraw @a [{"text":"[AFR] ","bold":true,"color":"dark_green"},{"text":"Gra rozpocznie się za 3...","color":"green","bold":false}]
 execute if score afr AC_time matches 12060 if score lang AC_lang matches 1 run tellraw @a [{"text":"[AFR] ","bold":true,"color":"dark_green"},{"text":"The game will begin in 3...","color":"green","bold":false}]
 execute if score afr AC_time matches 12040 if score lang AC_lang matches 0 run tellraw @a [{"text":"[AFR] ","bold":true,"color":"dark_green"},{"text":"Gra rozpocznie się za 2...","color":"green","bold":false}]

@@ -218,32 +218,39 @@ scoreboard objectives add AC_bedIron dummy
 scoreboard objectives add AC_bedGold dummy
 scoreboard objectives add AC_bedDiamond dummy
 scoreboard objectives add AC_bedEmerald dummy
+scoreboard objectives add AC_bedNetherite dummy
 scoreboard objectives add AC_bedDeathCheck deathCount
 scoreboard objectives add AC_bedRedCheck minecraft.mined:minecraft.red_bed
 scoreboard objectives add AC_bedYellowCheck minecraft.mined:minecraft.yellow_bed
 scoreboard objectives add AC_bedGreenCheck minecraft.mined:minecraft.lime_bed
 scoreboard objectives add AC_bedBlueCheck minecraft.mined:minecraft.blue_bed
-scoreboard objectives add AC_bedRespawnTime dummy
-scoreboard objectives add AC_bedAxe dummy
-scoreboard objectives add AC_bedPickaxe dummy
-scoreboard objectives add AC_bedSword dummy
-scoreboard objectives add AC_bedAxe2 dummy
-scoreboard objectives add AC_bedPickaxe2 dummy
-scoreboard objectives add AC_bedSword2 dummy
-scoreboard objectives add AC_bedArmor dummy
-scoreboard objectives add AC_bedBaseGenControl dummy
+scoreboard objectives add AC_bedOrangeCheck minecraft.mined:minecraft.orange_bed
+scoreboard objectives add AC_bedCyanCheck minecraft.mined:minecraft.cyan_bed
+scoreboard objectives add AC_bedPurpleCheck minecraft.mined:minecraft.purple_bed
+scoreboard objectives add AC_bedGrayCheck minecraft.mined:minecraft.gray_bed
 scoreboard objectives add AC_bedPickingIron minecraft.picked_up:minecraft.iron_ingot
 scoreboard objectives add AC_bedPickingGold minecraft.picked_up:minecraft.gold_ingot
-scoreboard objectives add AC_bedPlayersInGen dummy
-scoreboard objectives add AC_bedUsedBridgeEgg minecraft.used:minecraft.egg
+scoreboard objectives add AC_bedPickingEmerald minecraft.picked_up:minecraft.emerald
 scoreboard objectives add AC_bedTeamEliminationCheck dummy
+scoreboard objectives add AC_bedPlayersInGen dummy
 scoreboard objectives add AC_bedPlayersLeft dummy
 scoreboard objectives add AC_bedInvisGone dummy
 scoreboard objectives add AC_bedDamage minecraft.custom:minecraft.damage_taken
-scoreboard objectives add AC_bedMessageControl dummy
+scoreboard objectives add AC_bedUsedBridgeEgg minecraft.used:minecraft.egg
+scoreboard objectives add AC_bedRespawnTime dummy
 scoreboard objectives add AC_bedShears dummy
-scoreboard objectives add AC_bedCurrentY dummy
-scoreboard objectives add AC_bedTraps dummy
+scoreboard objectives add AC_bedAxe dummy
+scoreboard objectives add AC_bedPickaxe dummy
+scoreboard objectives add AC_bedSword dummy
+scoreboard objectives add AC_bedHowManyAxes dummy
+scoreboard objectives add AC_bedHowManyPickaxes dummy
+scoreboard objectives add AC_bedHowManySwords dummy
+scoreboard objectives add AC_bedArmor dummy
+scoreboard objectives add AC_bedTeamUpgrades dummy
+scoreboard objectives add AC_bedBaseGenControl dummy
+scoreboard objectives add AC_bedPocketCastle dummy
+scoreboard objectives add AC_bedPocketCastleDirection dummy
+scoreboard objectives add AC_bedUsedPocketCastle minecraft.used:minecraft.bat_spawn_egg
 team add ac_bedRed "BED - Czerwoni"
 team modify ac_bedRed collisionRule pushOtherTeams
 team modify ac_bedRed color red
@@ -264,6 +271,26 @@ team modify ac_bedBlue collisionRule pushOtherTeams
 team modify ac_bedBlue color blue
 team modify ac_bedBlue friendlyFire false
 team modify ac_bedBlue prefix [{"text":"Nieb ","color":"blue","bold":true},{"text":"/ ","color":"gray"}]
+team add ac_bedOrange "BED - Pomarańczowi"
+team modify ac_bedOrange collisionRule pushOtherTeams
+team modify ac_bedOrange color gold
+team modify ac_bedOrange friendlyFire false
+team modify ac_bedOrange prefix [{"text":"Pom ","color":"gold","bold":true},{"text":"/ ","color":"gray"}]
+team add ac_bedCyan "BED - Cyjanowi"
+team modify ac_bedCyan collisionRule pushOtherTeams
+team modify ac_bedCyan color aqua
+team modify ac_bedCyan friendlyFire false
+team modify ac_bedCyan prefix [{"text":"Cyj ","color":"aqua","bold":true},{"text":"/ ","color":"gray"}]
+team add ac_bedPurple "BED - Fioletowi"
+team modify ac_bedPurple collisionRule pushOtherTeams
+team modify ac_bedPurple color dark_purple
+team modify ac_bedPurple friendlyFire false
+team modify ac_bedPurple prefix [{"text":"Fiol ","color":"dark_purple","bold":true},{"text":"/ ","color":"gray"}]
+team add ac_bedGray "BED - Szarzy"
+team modify ac_bedGray collisionRule pushOtherTeams
+team modify ac_bedGray color gray
+team modify ac_bedGray friendlyFire false
+team modify ac_bedGray prefix [{"text":"Sza ","color":"gray","bold":true},{"text":"/ ","color":"gray"}]
 bossbar add ac_blp ac_blp
 bossbar set ac_blp name [{"text":"Block Party","color":"light_purple","bold":true},{"text":" - Czas do zniknięcia bloków","color":"dark_purple","bold":false}]
 bossbar set ac_blp color pink
@@ -875,7 +902,7 @@ bossbar set ac_arb-l name [{"text":"Arrow Barrage Legacy","color":"white","bold"
 bossbar set ac_arb-l color white
 bossbar set ac_arb-l max 6000
 bossbar set ac_arb-l style notched_10
-scoreboard objectives add ac_arb-lDeathCheck dummy
+scoreboard objectives add ac_arb-lDeathCheck deathCount
 scoreboard objectives add ac_arb-lAttack dummy
 scoreboard objectives add ac_arb-lArrow dummy
 

@@ -1,6 +1,6 @@
 execute if score hhh-l AC_time matches 3660 if score lang AC_lang matches 0 run tellraw @a [{"text":"[HHH] ","bold":true,"color":"dark_green"},{"text":"Gra rozpocznie się za 3...","color":"yellow","bold":false}]
 execute if score hhh-l AC_time matches 3660 if score lang AC_lang matches 1 run tellraw @a [{"text":"[HHH] ","bold":true,"color":"dark_green"},{"text":"The game begins in 3...","color":"yellow","bold":false}]
-execute if score hhh-l AC_time matches 3660 at @a run playsound minecraft:ac.jingles.countdown-aggressive master @a ~ ~ ~
+execute if score hhh-l AC_time matches 3660 as @a at @s run playsound minecraft:ac.jingles.countdown-aggressive master @a ~ ~ ~
 execute if score hhh-l AC_time matches 3640 if score lang AC_lang matches 0 run tellraw @a [{"text":"[HHH] ","bold":true,"color":"dark_green"},{"text":"Gra rozpocznie się za 2...","color":"yellow","bold":false}]
 execute if score hhh-l AC_time matches 3640 if score lang AC_lang matches 1 run tellraw @a [{"text":"[HHH] ","bold":true,"color":"dark_green"},{"text":"The game begins in 2...","color":"yellow","bold":false}]
 execute if score hhh-l AC_time matches 3620 if score lang AC_lang matches 0 run tellraw @a [{"text":"[HHH] ","bold":true,"color":"dark_green"},{"text":"Gra rozpocznie się za 1...","color":"yellow","bold":false}]

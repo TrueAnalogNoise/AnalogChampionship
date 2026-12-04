@@ -10,6 +10,7 @@ tp @a[tag=tobiko] -2000 37 2000
 execute as @a at @s run spawnpoint @s ~ ~ ~
 gamemode adventure @a[tag=InGame]
 gamemode spectator @a[tag=!InGame]
+execute as @a[tag=tobiko] run attribute @s entity_interaction_range base set 0
 
 execute if score lang AC_lang matches 0 run tellraw @a[tag=tobiko] [{"text":"[TBK] ","bold":true,"color":"dark_green"},{"text":"Jesteś Tobiko w tej grze. Zrzuć wszystkich w przepaść, aby wygrać!","color":"yellow","bold":false}]
 execute if score lang AC_lang matches 1 run tellraw @a[tag=tobiko] [{"text":"[TBK] ","bold":true,"color":"dark_green"},{"text":"You are the Tobiko in this round. Knock everyone into the void to win!","color":"yellow","bold":false}]

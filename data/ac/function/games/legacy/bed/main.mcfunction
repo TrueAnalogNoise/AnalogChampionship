@@ -53,12 +53,12 @@ execute if score bed1 AC_functions matches 1 if score second AC_bedTimer matches
 execute if score bed1 AC_functions matches 1 if score second AC_bedTimer matches 16 run function ac:games/legacy/bed/shops
 
 execute if score bed1 AC_functions matches 1 if score second AC_bedTimer matches 13 run function ac:games/legacy/bed/stock_items
-execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedSword2 run clear @s wooden_sword 0
-execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedPickaxe2 run clear @s wooden_pickaxe 0
-execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedAxe2 run clear @s wooden_axe 0
-execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedSword2=2..}] wooden_sword 1
-execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedPickaxe2=2..}] wooden_pickaxe 1
-execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedAxe2=2..}] wooden_axe 1
+execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedHowManySwords run clear @s wooden_sword 0
+execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedHowManyPickaxes run clear @s wooden_pickaxe 0
+execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedHowManyAxes run clear @s wooden_axe 0
+execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedHowManySwords=2..}] wooden_sword 1
+execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedHowManyPickaxes=2..}] wooden_pickaxe 1
+execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedHowManyAxes=2..}] wooden_axe 1
 execute if score bed1 AC_functions matches 1 as @a[tag=hasShears] store result score @s AC_bedShears run clear @s shears 0
 execute if score bed1 AC_functions matches 1 as @a[tag=hasShears] if score @s AC_bedShears matches 2.. run clear @s shears 1
 

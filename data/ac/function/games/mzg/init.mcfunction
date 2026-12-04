@@ -5,6 +5,7 @@ execute if score lang AC_lang matches 1 run tellraw @a [{"text":"[MZG] ","bold":
 execute if score lang AC_lang matches 0 run tellraw @a [{"text":"[MZG] ","bold":true,"color":"dark_green"},{"text":"⚠ Mapa jest w trakcie generowania - mogą wystąpić lagi.","color":"yellow","bold":false}]
 execute if score lang AC_lang matches 1 run tellraw @a [{"text":"[MZG] ","bold":true,"color":"dark_green"},{"text":"⚠ The map is generating - lag might be present.","color":"yellow","bold":false}]
 
+kill @e[tag=mzgMarker]
 tp @a 2500 53 1000
 gamemode spectator @a
 effect give @a[tag=InGame] saturation 60 5

@@ -1,96 +1,214 @@
-tag @r[tag=InGame,limit=1] add bedRed
-tag @r[tag=InGame,limit=1,tag=!bedRed] add bedYellow
-tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow] add bedGreen
-tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen] add bedBlue
-execute if score IGOverall AC_playercount matches 5.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedRed
-execute if score IGOverall AC_playercount matches 6.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedYellow
-execute if score IGOverall AC_playercount matches 7.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedGreen
-execute if score IGOverall AC_playercount matches 8.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedBlue
-execute if score IGOverall AC_playercount matches 9.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedRed
-execute if score IGOverall AC_playercount matches 10.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedYellow
-execute if score IGOverall AC_playercount matches 11.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedGreen
-execute if score IGOverall AC_playercount matches 12.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedBlue
-execute if score IGOverall AC_playercount matches 13.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedRed
-execute if score IGOverall AC_playercount matches 14.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedYellow
-execute if score IGOverall AC_playercount matches 15.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedGreen
-execute if score IGOverall AC_playercount matches 16.. run tag @r[tag=InGame,limit=1,tag=!bedRed,tag=!bedYellow,tag=!bedGreen,tag=!bedBlue] add bedBlue
-execute if score IGOverall AC_playercount matches 17.. run gamemode spectator @a[tag=!bedBlue,tag=!bedRed,tag=!bedYellow,tag=!bedGreen]
+team join ac_bedRed @a[tag=spawn1]
+team join ac_bedRed @a[tag=spawn2]
+team join ac_bedGreen @a[tag=spawn3]
+team join ac_bedGreen @a[tag=spawn4]
+team join ac_bedYellow @a[tag=spawn5]
+team join ac_bedYellow @a[tag=spawn6]
+team join ac_bedBlue @a[tag=spawn7]
+team join ac_bedBlue @a[tag=spawn8]
+team join ac_bedOrange @a[tag=spawn9]
+team join ac_bedOrange @a[tag=spawn10]
+team join ac_bedCyan @a[tag=spawn11]
+team join ac_bedCyan @a[tag=spawn12]
+team join ac_bedPurple @a[tag=spawn13]
+team join ac_bedPurple @a[tag=spawn14]
+team join ac_bedGray @a[tag=spawn15]
+team join ac_bedGray @a[tag=spawn16]
 
-team join ac_bedRed @a[tag=bedRed]
-team join ac_bedYellow @a[tag=bedYellow]
-team join ac_bedGreen @a[tag=bedGreen]
-team join ac_bedBlue @a[tag=bedBlue]
+scoreboard players set red-sharpness AC_bedTeamUpgrades 0
+scoreboard players set green-sharpness AC_bedTeamUpgrades 0
+scoreboard players set yellow-sharpness AC_bedTeamUpgrades 0
+scoreboard players set blue-sharpness AC_bedTeamUpgrades 0
+scoreboard players set orange-sharpness AC_bedTeamUpgrades 0
+scoreboard players set cyan-sharpness AC_bedTeamUpgrades 0
+scoreboard players set purple-sharpness AC_bedTeamUpgrades 0
+scoreboard players set gray-sharpness AC_bedTeamUpgrades 0
 
-execute as @a[tag=InGame] run function ac:games/bed/give_armor
+scoreboard players set red-protection AC_bedTeamUpgrades 0
+scoreboard players set green-protection AC_bedTeamUpgrades 0
+scoreboard players set yellow-protection AC_bedTeamUpgrades 0
+scoreboard players set blue-protection AC_bedTeamUpgrades 0
+scoreboard players set orange-protection AC_bedTeamUpgrades 0
+scoreboard players set cyan-protection AC_bedTeamUpgrades 0
+scoreboard players set purple-protection AC_bedTeamUpgrades 0
+scoreboard players set gray-protection AC_bedTeamUpgrades 0
 
-scoreboard players reset @a AC_bedRedCheck
-scoreboard players reset @a AC_bedYellowCheck
-scoreboard players reset @a AC_bedGreenCheck
-scoreboard players reset @a AC_bedBlueCheck
+scoreboard players set red-haste AC_bedTeamUpgrades 0
+scoreboard players set green-haste AC_bedTeamUpgrades 0
+scoreboard players set yellow-haste AC_bedTeamUpgrades 0
+scoreboard players set blue-haste AC_bedTeamUpgrades 0
+scoreboard players set orange-haste AC_bedTeamUpgrades 0
+scoreboard players set cyan-haste AC_bedTeamUpgrades 0
+scoreboard players set purple-haste AC_bedTeamUpgrades 0
+scoreboard players set gray-haste AC_bedTeamUpgrades 0
 
-tag @a remove Sharp1
-tag @a remove Haste1
-tag @a remove Haste2
-tag @a remove Prot1
-tag @a remove Prot2
-tag @a remove Prot3
-tag @a remove Prot4
-tag @a remove hasStoneSword
-tag @a remove hasIronSword
-tag @a remove hasDiamondSword
-tag @a remove hasShears
-tag @a remove hasChainArmor
-tag @a remove hasIronArmor
-tag @a remove hasDiamondArmor
+scoreboard players set red-ironforge AC_bedTeamUpgrades 0
+scoreboard players set green-ironforge AC_bedTeamUpgrades 0
+scoreboard players set yellow-ironforge AC_bedTeamUpgrades 0
+scoreboard players set blue-ironforge AC_bedTeamUpgrades 0
+scoreboard players set orange-ironforge AC_bedTeamUpgrades 0
+scoreboard players set cyan-ironforge AC_bedTeamUpgrades 0
+scoreboard players set purple-ironforge AC_bedTeamUpgrades 0
+scoreboard players set gray-ironforge AC_bedTeamUpgrades 0
+
+scoreboard players set red-healpool AC_bedTeamUpgrades 0
+scoreboard players set green-healpool AC_bedTeamUpgrades 0
+scoreboard players set yellow-healpool AC_bedTeamUpgrades 0
+scoreboard players set blue-healpool AC_bedTeamUpgrades 0
+scoreboard players set orange-healpool AC_bedTeamUpgrades 0
+scoreboard players set cyan-healpool AC_bedTeamUpgrades 0
+scoreboard players set purple-healpool AC_bedTeamUpgrades 0
+scoreboard players set gray-healpool AC_bedTeamUpgrades 0
+
+scoreboard players set red-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set green-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set yellow-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set blue-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set orange-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set cyan-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set purple-trap-slot1 AC_bedTeamUpgrades 0
+scoreboard players set gray-trap-slot1 AC_bedTeamUpgrades 0
+
+scoreboard players set red-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set green-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set yellow-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set blue-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set orange-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set cyan-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set purple-trap-slot2 AC_bedTeamUpgrades 0
+scoreboard players set gray-trap-slot2 AC_bedTeamUpgrades 0
+
+scoreboard players set red-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set green-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set yellow-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set blue-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set orange-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set cyan-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set purple-trap-slot3 AC_bedTeamUpgrades 0
+scoreboard players set gray-trap-slot3 AC_bedTeamUpgrades 0
+
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace red_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace green_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace yellow_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace blue_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace orange_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace cyan_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace purple_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace gray_wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace red_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace green_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace yellow_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace blue_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace orange_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace cyan_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace purple_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace gray_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace oak_planks
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace end_stone
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace ancient_debris
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace obsidian
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace ladder
+
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace red_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace green_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace yellow_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace blue_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace orange_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace cyan_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace purple_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace gray_wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace red_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace green_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace yellow_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace blue_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace orange_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace cyan_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace purple_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace gray_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace oak_planks
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace end_stone
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ancient_debris
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace obsidian
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ladder
+
 tag @a remove smoerc
 tag @a remove bedDeathCooldown
 tag @a remove bedDestroyed
 tag @a remove bedDead
-tag @a remove hasTrident1
-tag @a remove hasTrident2
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Heal1
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Heal2
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap1-1
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap1-2
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap1-3
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap2-1
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap2-2
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap2-3
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap3-1
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap3-2
-tag @e[type=chest_minecart,tag=bedTeamShop] remove Trap3-3
-tag @e[type=chest_minecart,tag=bedTeamShop] remove hasTrap1
-tag @e[type=chest_minecart,tag=bedTeamShop] remove hasTrap2
-tag @e[type=chest_minecart,tag=bedTeamShop] remove hasTrap3
 
-execute as @a[tag=InGame] run item replace entity @s enderchest.0 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.1 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.2 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.3 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.4 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.5 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.6 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.7 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.8 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.9 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.10 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.11 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.12 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.13 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.14 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.15 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.16 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.17 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.18 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.19 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.20 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.21 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.22 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.23 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.24 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.25 with air
-execute as @a[tag=InGame] run item replace entity @s enderchest.26 with air
-data merge block 1437 56 -1055 {Items:[{}]}
-data merge block 1555 56 -1063 {Items:[{}]}
-data merge block 1563 56 -945 {Items:[{}]}
-data merge block 1445 56 -937 {Items:[{}]}
+item fill entity @a[tag=InGame] enderchest.* with air
+execute if score bed AC_chosenMap matches 1 run data merge block 1021 37 1936 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 1064 37 1985 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 1064 37 2021 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 1015 37 2064 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 979 37 2064 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 936 37 2015 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 936 37 1979 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data merge block 985 37 1936 {Items:[{}]}
+
+execute if score bed AC_chosenMap matches 2 run data merge block 366 48 -2055 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 448 48 -2126 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 553 48 -2126 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 633 48 -2049 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 633 48 -1944 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 547 48 -1865 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 442 48 -1865 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data merge block 366 48 -1950 {Items:[{}]}
+
+execute if score bed AC_chosenMap matches 1 run spawnpoint @a 1000 75 2000
+execute if score bed AC_chosenMap matches 2 run spawnpoint @a 500 95 -2000
+
+scoreboard players set @a AC_bedSword 0
+scoreboard players set @a AC_bedPickaxe 0
+scoreboard players set @a AC_bedAxe 0
+scoreboard players set @a AC_bedShears 0
+scoreboard players set @a AC_bedArmor 0
+
+execute if score bed AC_chosenMap matches 1 run setblock 1018 34 1943 red_bed[part=foot,facing=north]
+execute if score bed AC_chosenMap matches 1 run setblock 1018 34 1942 red_bed[part=head,facing=north]
+
+execute if score bed AC_chosenMap matches 1 run setblock 1057 34 1982 lime_bed[part=foot,facing=east]
+execute if score bed AC_chosenMap matches 1 run setblock 1058 34 1982 lime_bed[part=head,facing=east]
+
+execute if score bed AC_chosenMap matches 1 run setblock 1057 34 2018 yellow_bed[part=foot,facing=east]
+execute if score bed AC_chosenMap matches 1 run setblock 1058 34 2018 yellow_bed[part=head,facing=east]
+
+execute if score bed AC_chosenMap matches 1 run setblock 1018 34 2057 blue_bed[part=foot,facing=south]
+execute if score bed AC_chosenMap matches 1 run setblock 1018 34 2058 blue_bed[part=head,facing=south]
+
+execute if score bed AC_chosenMap matches 1 run setblock 982 34 2057 orange_bed[part=foot,facing=south]
+execute if score bed AC_chosenMap matches 1 run setblock 982 34 2058 orange_bed[part=head,facing=south]
+
+execute if score bed AC_chosenMap matches 1 run setblock 943 34 2018 cyan_bed[part=foot,facing=west]
+execute if score bed AC_chosenMap matches 1 run setblock 942 34 2018 cyan_bed[part=head,facing=west]
+
+execute if score bed AC_chosenMap matches 1 run setblock 943 34 1982 purple_bed[part=foot,facing=west]
+execute if score bed AC_chosenMap matches 1 run setblock 942 34 1982 purple_bed[part=head,facing=west]
+
+execute if score bed AC_chosenMap matches 1 run setblock 982 34 1943 gray_bed[part=foot,facing=north]
+execute if score bed AC_chosenMap matches 1 run setblock 982 34 1942 gray_bed[part=head,facing=north]
+
+
+execute if score bed AC_chosenMap matches 2 run setblock 381 48 -2052 red_bed[part=foot,facing=west]
+execute if score bed AC_chosenMap matches 2 run setblock 380 48 -2052 red_bed[part=head,facing=west]
+
+execute if score bed AC_chosenMap matches 2 run setblock 445 48 -2111 lime_bed[part=foot,facing=north]
+execute if score bed AC_chosenMap matches 2 run setblock 445 48 -2112 lime_bed[part=head,facing=north]
+
+execute if score bed AC_chosenMap matches 2 run setblock 550 48 -2111 yellow_bed[part=foot,facing=north]
+execute if score bed AC_chosenMap matches 2 run setblock 550 48 -2112 yellow_bed[part=head,facing=north]
+
+execute if score bed AC_chosenMap matches 2 run setblock 618 48 -2052 blue_bed[part=foot,facing=east]
+execute if score bed AC_chosenMap matches 2 run setblock 619 48 -2052 blue_bed[part=head,facing=east]
+
+execute if score bed AC_chosenMap matches 2 run setblock 618 48 -1947 orange_bed[part=foot,facing=east]
+execute if score bed AC_chosenMap matches 2 run setblock 619 48 -1947 orange_bed[part=head,facing=east]
+
+execute if score bed AC_chosenMap matches 2 run setblock 550 48 -1880 cyan_bed[part=foot,facing=south]
+execute if score bed AC_chosenMap matches 2 run setblock 550 48 -1879 cyan_bed[part=head,facing=south]
+
+execute if score bed AC_chosenMap matches 2 run setblock 550 48 -1880 purple_bed[part=foot,facing=south]
+execute if score bed AC_chosenMap matches 2 run setblock 550 48 -1879 purple_bed[part=head,facing=south]
+
+execute if score bed AC_chosenMap matches 2 run setblock 381 48 -1947 gray_bed[part=foot,facing=west]
+execute if score bed AC_chosenMap matches 2 run setblock 380 48 -1947 gray_bed[part=head,facing=west]

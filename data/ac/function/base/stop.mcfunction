@@ -260,7 +260,7 @@ scoreboard players set tcb-l AC_running 0
 scoreboard players set tcb-l1 AC_functions 0
 scoreboard players set tcb-l2 AC_functions 0
 scoreboard players set tcb-l3 AC_functions 0
-scoreboard players reset @a AC_tcbDeathCheck
+scoreboard players reset @a AC_tcb-lDeathCheck
 bossbar set ac_tcb-l visible false
 # // Murder //
 scoreboard players set mrd-l AC_running 0

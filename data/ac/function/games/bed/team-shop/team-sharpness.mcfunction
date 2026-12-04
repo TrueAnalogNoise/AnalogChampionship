@@ -1,0 +1,99 @@
+execute if score red-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedRed] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score red-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedRed] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score green-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedGreen] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score green-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedGreen] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedYellow] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedYellow] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score blue-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedBlue] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score blue-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedBlue] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score orange-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedOrange] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score orange-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedOrange] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedCyan] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedCyan] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score purple-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedPurple] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score purple-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedPurple] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+execute if score gray-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 0 run tellraw @s[team=ac_bedGray] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Nie ma potrójnie ostrego miecza, to nie PH.","color":"red","bold":false}]
+execute if score gray-sharpness AC_bedTeamUpgrades matches 2 if score lang AC_lang matches 1 run tellraw @s[team=ac_bedGray] [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"If you want to see a triple sharpened sword, visit PH.","color":"red","bold":false}]
+
+
+
+execute if score red-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedRed] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score red-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedRed] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score red-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedRed] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"red",team_c:"Red"}
+
+execute if score red-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedRed] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score red-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedRed] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score red-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedRed] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"red",team_c:"Red"}
+
+
+execute if score green-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedGreen] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score green-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedGreen] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score green-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedGreen] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"green",team_c:"Green"}
+
+execute if score green-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedGreen] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score green-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedGreen] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score green-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedGreen] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"green",team_c:"Green"}
+
+
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedYellow] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedYellow] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedYellow] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"yellow",team_c:"Yellow"}
+
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedYellow] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedYellow] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score yellow-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedYellow] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"yellow",team_c:"Yellow"}
+
+
+execute if score blue-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedBlue] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score blue-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedBlue] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score blue-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedBlue] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"blue",team_c:"Blue"}
+
+execute if score blue-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedBlue] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score blue-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedBlue] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score blue-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedBlue] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"blue",team_c:"Blue"}
+
+
+execute if score orange-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedOrange] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score orange-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedOrange] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score orange-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedOrange] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"orange",team_c:"Orange"}
+
+execute if score orange-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedOrange] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score orange-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedOrange] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score orange-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedOrange] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"orange",team_c:"Orange"}
+
+
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedCyan] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedCyan] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedCyan] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"cyan",team_c:"Cyan"}
+
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedCyan] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedCyan] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score cyan-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedCyan] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"cyan",team_c:"Cyan"}
+
+
+execute if score purple-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedPurple] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score purple-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedPurple] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score purple-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedPurple] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"purple",team_c:"Purple"}
+
+execute if score purple-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedPurple] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score purple-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedPurple] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score purple-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedPurple] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"purple",team_c:"Purple"}
+
+
+execute if score gray-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedGray] AC_bedDiamond matches 10.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby ulepszyć Ostry miecz","color":"gray","bold":false}]
+execute if score gray-sharpness AC_bedTeamUpgrades matches 1 unless score @s[team=ac_bedGray] AC_bedDiamond matches 10.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to upgrade Sharpened Swords","color":"gray","bold":false}]
+execute if score gray-sharpness AC_bedTeamUpgrades matches 1 if score @s[team=ac_bedGray] AC_bedDiamond matches 10.. run function ac:games/bed/buy/team-sharpness {team:"gray",team_c:"Gray"}
+
+execute if score gray-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedGray] AC_bedDiamond matches 4.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Potrzebujesz więcej ","color":"gray","bold":false},{"text":"Diamentów","color":"aqua"},{"text":" aby kupić Ostry miecz","color":"gray","bold":false}]
+execute if score gray-sharpness AC_bedTeamUpgrades matches 0 unless score @s[team=ac_bedGray] AC_bedDiamond matches 4.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You need more ","color":"gray","bold":false},{"text":"Diamonds","color":"aqua"},{"text":" to buy Sharpened Swords","color":"gray","bold":false}]
+execute if score gray-sharpness AC_bedTeamUpgrades matches 0 if score @s[team=ac_bedGray] AC_bedDiamond matches 4.. run function ac:games/bed/buy/team-sharpness {team:"gray",team_c:"Gray"}
+
+
+execute as @e[type=chest_minecart,tag=bedTeamShop] run function ac:games/bed/shop2

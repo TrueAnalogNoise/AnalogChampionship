@@ -33,6 +33,6 @@
     "disallowed_faces": [],
     "loot": "ac:hhh_check",
     "drop_strategy": "from_middle",
-    "item_damage_per_use": 1
+    "item_damage_per_use": 0
   }
 ]

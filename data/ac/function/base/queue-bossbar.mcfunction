@@ -51,8 +51,10 @@ $execute if score Queue$(queue) AC_QueuedCount matches -1 run data modify storag
 $execute if score Queue$(queue) AC_QueuedCount matches -2 run data modify storage ac:queue.$(queue) mode_name set value "Hoe Hoe Hoe (Legacy)"
 $execute if score Queue$(queue) AC_QueuedCount matches -3 run data modify storage ac:queue.$(queue) mode_name set value "Capture The Flag (4v12)"
 $execute if score Queue$(queue) AC_QueuedCount matches -4 run data modify storage ac:queue.$(queue) mode_name set value "Bed Wars (4v12)"
-$execute if score Queue$(queue) AC_QueuedCount matches -5 run data modify storage ac:queue.$(queue) mode_name set value "Parkour Knockout Endless"
-$execute if score Queue$(queue) AC_QueuedCount matches -6 run data modify storage ac:queue.$(queue) mode_name set value "Parkour Racing (Experimental)"
+$execute if score Queue$(queue) AC_QueuedCount matches -5 run data modify storage ac:queue.$(queue) mode_name set value "The Chamber"
+$execute if score Queue$(queue) AC_QueuedCount matches -6 run data modify storage ac:queue.$(queue) mode_name set value "Murder"
+
+$execute if score Queue$(queue) AC_QueuedCount matches -101 run data modify storage ac:queue.$(queue) mode_name set value "Parkour Knockout Endless"
 
 $execute if score Queue$(queue) AC_QueuedCount matches 999 if score lang AC_lang matches 0 run data modify storage ac:queue.$(queue) mode_name set value "Szybka gra"
 $execute if score Queue$(queue) AC_QueuedCount matches 999 if score lang AC_lang matches 1 run data modify storage ac:queue.$(queue) mode_name set value "Quickplay"

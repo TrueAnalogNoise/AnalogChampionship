@@ -4,17 +4,17 @@ gamemode adventure @a[tag=InGame]
 gamemode spectator @a[tag=!InGame]
 bossbar set minecraft:ac_hhh visible true
 bossbar set minecraft:ac_hhh players @a
-scoreboard players reset @a AC_hhhTotalWool
-scoreboard players reset total AC_hhhTotalWool
-scoreboard players reset @a AC_hhhUsedHoe
-scoreboard players set hhh AC_time 3700
-scoreboard players set hhh AC_running 1
+scoreboard players reset @a AC_hhh-lTotalWool
+scoreboard players reset total AC_hhh-lTotalWool
+scoreboard players reset @a AC_hhh-lUsedHoe
+scoreboard players set hhh-l AC_time 3700
+scoreboard players set hhh-l AC_running 1
 scoreboard players set #dupa AC_pointBuffer 2
 function ac:base/protip
 tp @a 0 52 -1500
 fill -30 50 -1530 30 50 -1470 grass_block
 clear @a[tag=InGame]
-scoreboard players set max AC_hhhTotalWool 3721
+scoreboard players set max AC_hhh-lTotalWool 3721
 
 function ac:base/add-spawntags
 gamemode spectator @a[tag=spawn17]

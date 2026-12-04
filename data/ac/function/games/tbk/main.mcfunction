@@ -68,6 +68,7 @@ execute if score tbk AC_time matches 0 run scoreboard players set tbk1 AC_functi
 execute if score tbk AC_time matches 0 run clear @a
 execute if score tbk AC_time matches 0 run bossbar set ac_tbk visible false
 execute if score tbk AC_time matches 0 if score plugin_active AC_misc matches 1 run function ac:games/tbk/fly-stop {p:"p"}
+execute if score tbk AC_time matches 0 run execute as @a[tag=InGame] run attribute @s entity_interaction_range base reset
 execute if score tbk AC_time matches -120 run tp @a 0 50 0
 execute if score tbk AC_time matches -120 run spawnpoint @a 0 50 0
 execute if score tbk AC_time matches -120 run gamemode adventure @a

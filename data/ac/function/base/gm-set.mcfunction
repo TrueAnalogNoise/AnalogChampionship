@@ -59,5 +59,18 @@ execute if score gm AC_gamemode matches 999 if score lang AC_lang matches 1 run 
 execute if score gm AC_gamemode matches 1000 if score lang AC_lang matches 0 run data modify storage ac_modes set set value "Rankingowa"
 execute if score gm AC_gamemode matches 1000 if score lang AC_lang matches 1 run data modify storage ac_modes set set value "Ranked"
 
-title @a actionbar {interpret:true,"storage":"ac_modes","nbt":"set","bold":true,"color":"gold"}
+
+execute if score gm AC_gamemode matches -1 run data modify storage ac_modes set set value "Arrow Barrage (Legacy)"
+execute if score gm AC_gamemode matches -2 run data modify storage ac_modes set set value "Hoe Hoe Hoe"
+execute if score gm AC_gamemode matches -3 run data modify storage ac_modes set set value "Capture The Flag (4v12)"
+execute if score gm AC_gamemode matches -4 run data modify storage ac_modes set set value "Bed Wars (4v12)"
+execute if score gm AC_gamemode matches -5 run data modify storage ac_modes set set value "The Chamber"
+execute if score gm AC_gamemode matches -6 run data modify storage ac_modes set set value "Murder"
+
+execute if score gm AC_gamemode matches -101 run data modify storage ac_modes set set value "Parkour Knockout Endless"
+
+execute if score gm AC_gamemode matches 1000.. run title @a actionbar {interpret:true,"storage":"ac_modes","nbt":"set","bold":true,"color":"aqua"}
+execute if score gm AC_gamemode matches 1..999 run title @a actionbar {interpret:true,"storage":"ac_modes","nbt":"set","bold":true,"color":"gold"}
+execute if score gm AC_gamemode matches -100..-1 run title @a actionbar {interpret:true,"storage":"ac_modes","nbt":"set","bold":true,"color":"white"}
+execute if score gm AC_gamemode matches ..-101 run title @a actionbar {interpret:true,"storage":"ac_modes","nbt":"set","bold":true,"color":"yellow"}
 scoreboard players set forcemap AC_misc 0

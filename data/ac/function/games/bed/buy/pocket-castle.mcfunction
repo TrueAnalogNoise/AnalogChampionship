@@ -1,0 +1,12 @@
+give @s[team=ac_bedRed] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamRed"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedGreen] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamGreen"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedYellow] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamYellow"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedBlue] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamBlue"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedOrange] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamOrange"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedCyan] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamCyan"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedPurple] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamPurple"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+give @s[team=ac_bedGray] bat_spawn_egg[item_model="minecraft:chest",can_place_on={blocks:"#ac:allblocks"},entity_data={id:"marker",Tags:["bedPocketCastle","teamGray"]},use_cooldown={seconds:6,cooldown_group:"ac:bed_pocketcastle"}]
+clear @s iron_ingot 25
+execute if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Zakupiono Zamek kieszonkowy","color":"white","bold":false}]
+execute if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You've bought a Pocket Castle","color":"white","bold":false}]
+execute at @s run playsound minecraft:ac.jingles.buy record @s ~ ~ ~

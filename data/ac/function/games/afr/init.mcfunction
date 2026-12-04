@@ -3,7 +3,6 @@ execute if score lang AC_lang matches 1 run tellraw @a [{"text":"[AFR] ","bold":
 forceload add 2669 1831 2506 2165
 forceload add 2506 1831 2331 2169
 
-fill 2669 -6 1831 2331 72 2169 air
 function ac:games/afr/generate
 
 kill @e[type=item]

@@ -1,3 +1,5 @@
+fill 2669 -6 1831 2331 72 2169 air
+
 place template ac:afr/mid 2477 38 1977 none none
 
 place template ac:afr/inner-center 2429 31 1977 none none

@@ -1,5 +1,5 @@
 execute if score bwr2 AC_functions matches 1 run function ac:games/bwr/bossbar
-execute if score bwr2 AC_functions matches 1 as @e[type=item,nbt={Item:{id:"minecraft:white_wool"}}] run data merge entity @s {Item:{components:{can_place_on:{blocks:"#ac:allblocks"}}}}
+execute if score bwr2 AC_functions matches 1 as @e[type=item,nbt={Item:{id:"minecraft:white_wool"}}] unless data entity @s {Item:{components:{can_place_on:{blocks:"#ac:allblocks"}}}} run data merge entity @s {Item:{components:{can_place_on:{blocks:"#ac:allblocks"}}}}
 
 execute if score bwr2 AC_functions matches 1 as @a[scores={AC_bwrWoolDetection=1..}] at @s run function ac:games/bwr/blocktimer
 execute if score bwr2 AC_functions matches 1 run scoreboard players add @e[tag=in_wool] AC_bwrBlockTimer 1
