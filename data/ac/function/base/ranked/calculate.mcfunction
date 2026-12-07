@@ -22,10 +22,9 @@ execute if score NowPlaying AC_CurrentlyPlayed matches 35 as @s run function ac:
 execute if score NowPlaying AC_CurrentlyPlayed matches 40 as @s run function ac:base/ranked/calc/generic
 execute if score NowPlaying AC_CurrentlyPlayed matches 42 as @s run function ac:base/ranked/calc/generic
 execute if score NowPlaying AC_CurrentlyPlayed matches 43 as @s run function ac:base/ranked/calc/generic
-# tryby 4v12 - kolejno: battlebox, bridge, bedwars
+# tryby 4v12 - kolejno: battlebox, bridge
 execute if score NowPlaying AC_CurrentlyPlayed matches 18 as @s run function ac:base/ranked/calc/4v12
 execute if score NowPlaying AC_CurrentlyPlayed matches 19 as @s run function ac:base/ranked/calc/4v12
-execute if score NowPlaying AC_CurrentlyPlayed matches 20 as @s run function ac:base/ranked/calc/4v12
 # tryby 8v8 - kolejno: dodgebolt, ctf, pointcontrol, turfwars, parkourtag, castled
 execute if score NowPlaying AC_CurrentlyPlayed matches 10 as @s run function ac:base/ranked/calc/8v8
 execute if score NowPlaying AC_CurrentlyPlayed matches 14 as @s run function ac:base/ranked/calc/8v8
@@ -50,6 +49,7 @@ execute if score NowPlaying AC_CurrentlyPlayed matches 2 as @s run function ac:b
 execute if score NowPlaying AC_CurrentlyPlayed matches 3 as @s run function ac:base/ranked/calc/inf
 execute if score NowPlaying AC_CurrentlyPlayed matches 7 as @s run function ac:base/ranked/calc/omc
 execute if score NowPlaying AC_CurrentlyPlayed matches 13 as @s run function ac:base/ranked/calc/bwr
+execute if score NowPlaying AC_CurrentlyPlayed matches 20 as @s run function ac:base/ranked/calc/bed
 execute if score NowPlaying AC_CurrentlyPlayed matches 21 as @s run function ac:base/ranked/calc/tmf
 execute if score NowPlaying AC_CurrentlyPlayed matches 22 as @s run function ac:base/ranked/calc/prh
 execute if score NowPlaying AC_CurrentlyPlayed matches 24 as @s run function ac:base/ranked/calc/spb

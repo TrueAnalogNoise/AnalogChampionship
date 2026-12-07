@@ -4,16 +4,16 @@ execute as @e[type=item] if items entity @s container.0 *[custom_data={bed_tool:
 execute as @e[type=item] if items entity @s container.0 *[custom_data={bed_tool:4}] run kill @s
 
 scoreboard players set @a AC_bedAxe 0
-scoreboard players set @a[tag=hasAxe,scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:diamond_axe"}]}] AC_bedAxe 4
-scoreboard players set @a[tag=hasAxe,scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:iron_axe"}]}] AC_bedAxe 3
-scoreboard players set @a[tag=hasAxe,scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:stone_axe"}]}] AC_bedAxe 2
-scoreboard players set @a[tag=hasAxe,scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:wooden_axe"}]}] AC_bedAxe 1
+scoreboard players set @a[scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:diamond_axe"}]}] AC_bedAxe 4
+scoreboard players set @a[scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:iron_axe"}]}] AC_bedAxe 3
+scoreboard players set @a[scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:stone_axe"}]}] AC_bedAxe 2
+scoreboard players set @a[scores={AC_bedAxe=0},nbt={Inventory:[{id:"minecraft:wooden_axe"}]}] AC_bedAxe 1
 
 scoreboard players set @a AC_bedPickaxe 0
-scoreboard players set @a[tag=hasPickaxe,scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:diamond_pickaxe"}]}] AC_bedPickaxe 4
-scoreboard players set @a[tag=hasPickaxe,scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:golden_pickaxe"}]}] AC_bedPickaxe 3
-scoreboard players set @a[tag=hasPickaxe,scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:iron_pickaxe"}]}] AC_bedPickaxe 2
-scoreboard players set @a[tag=hasPickaxe,scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:wooden_pickaxe"}]}] AC_bedPickaxe 1
+scoreboard players set @a[scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:diamond_pickaxe"}]}] AC_bedPickaxe 4
+scoreboard players set @a[scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:golden_pickaxe"}]}] AC_bedPickaxe 3
+scoreboard players set @a[scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:iron_pickaxe"}]}] AC_bedPickaxe 2
+scoreboard players set @a[scores={AC_bedPickaxe=0},nbt={Inventory:[{id:"minecraft:wooden_pickaxe"}]}] AC_bedPickaxe 1
 
 scoreboard players set @a AC_bedSword 0
 scoreboard players set @a[scores={AC_bedSword=0},nbt={Inventory:[{id:"minecraft:netherite_sword"}]}] AC_bedSword 5

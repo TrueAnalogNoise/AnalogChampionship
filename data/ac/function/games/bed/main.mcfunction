@@ -65,15 +65,15 @@ execute if score bed AC_time matches 1..36000 if score second AC_bedTimer matche
 execute if score bed AC_time matches 1..36000 if score second AC_bedTimer matches 11 run function ac:games/bed/shops
 execute if score bed AC_time matches 1..36000 if score second AC_bedTimer matches 16 run function ac:games/bed/shops
 
-execute if score bed1 AC_functions matches 1 if score second AC_bedTimer matches 13 run function ac:games/bed/stock-items
-execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedHowManySwords run clear @s wooden_sword 0
-execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedHowManyPickaxes run clear @s wooden_pickaxe 0
-execute if score bed1 AC_functions matches 1 as @a[tag=InGame] store result score @s AC_bedHowManyAxes run clear @s wooden_axe 0
-execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedHowManySwords=2..}] wooden_sword 1
-execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedHowManyPickaxes=2..}] wooden_pickaxe 1
-execute if score bed1 AC_functions matches 1 run clear @a[tag=InGame,scores={AC_bedHowManyAxes=2..}] wooden_axe 1
-execute if score bed1 AC_functions matches 1 as @a[tag=hasShears] store result score @s AC_bedShears run clear @s shears 0
-execute if score bed1 AC_functions matches 1 as @a[tag=hasShears] if score @s AC_bedShears matches 2.. run clear @s shears 1
+execute if score second AC_bedTimer matches 13 run function ac:games/bed/stock-items
+execute as @a[tag=InGame] store result score @s AC_bedHowManySwords run clear @s wooden_sword 0
+execute as @a[tag=InGame] store result score @s AC_bedHowManyPickaxes run clear @s wooden_pickaxe 0
+execute as @a[tag=InGame] store result score @s AC_bedHowManyAxes run clear @s wooden_axe 0
+execute run clear @a[tag=InGame,scores={AC_bedHowManySwords=2..}] wooden_sword 1
+execute run clear @a[tag=InGame,scores={AC_bedHowManyPickaxes=2..}] wooden_pickaxe 1
+execute run clear @a[tag=InGame,scores={AC_bedHowManyAxes=2..}] wooden_axe 1
+execute as @a[tag=hasShears] store result score @s AC_bedShears run clear @s shears 0
+execute as @a[tag=hasShears] if score @s AC_bedShears matches 2.. run clear @s shears 1
 
 scoreboard players add bedGenItemRot AC_misc 2
 execute as @e[tag=bedGen] store result entity @s Rotation[0] float 1 run scoreboard players get bedGenItemRot AC_misc
@@ -196,6 +196,9 @@ execute if score bed AC_time matches -1 run tag @a remove bedOrange
 execute if score bed AC_time matches -1 run tag @a remove bedCyan
 execute if score bed AC_time matches -1 run tag @a remove bedPurple
 execute if score bed AC_time matches -1 run tag @a remove bedGray
+execute if score bed AC_time matches -1 run tag @a remove hasShears
+execute if score bed AC_time matches -1 run tag @a remove hasTrident1
+execute if score bed AC_time matches -1 run tag @a remove hasTrident2
 execute if score bed AC_time matches -1 run gamerule natural_health_regeneration true
 execute if score bed AC_time matches -1 run weather clear
 

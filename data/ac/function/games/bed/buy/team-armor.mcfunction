@@ -1,5 +1,6 @@
 $scoreboard players add $(team)-protection AC_bedTeamUpgrades 1
 
+$execute as @a[team=ac_bed$(team_c)] run item fill entity @s armor.* with air
 $execute as @a[team=ac_bed$(team_c)] unless entity @s[tag=drankInvis] run function ac:games/bed/give-armor
 
 $execute as @a[team=ac_bed$(team_c)] at @s run playsound minecraft:ac.jingles.buy record @s ~ ~ ~
