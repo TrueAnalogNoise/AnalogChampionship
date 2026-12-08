@@ -158,17 +158,17 @@ execute store result score cyan AC_bedPlayersLeft if entity @a[team=ac_bedCyan,t
 execute store result score purple AC_bedPlayersLeft if entity @a[team=ac_bedPurple,tag=!bedDead]
 execute store result score gray AC_bedPlayersLeft if entity @a[team=ac_bedGray,tag=!bedDead]
 
-execute if score bed6 AC_functions matches 1 as @a[tag=!drankInvis] if entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run function ac:games/bed/invis
-execute if score bed6 AC_functions matches 1 as @a[tag=InGame] if score @s AC_bedDamage matches 1.. store success score @s AC_bedInvisGone run effect clear @s invisibility
-execute if score bed6 AC_functions matches 1 as @a[tag=InGame] if score @s AC_bedInvisGone matches 1.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Poniosłeś obrażenia i straciłeś swoją niewidzialność!","color":"red","bold":false}]
-execute if score bed6 AC_functions matches 1 as @a[tag=InGame] if score @s AC_bedInvisGone matches 1.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You took damage and lost your invisibility!","color":"red","bold":false}]
-execute if score bed6 AC_functions matches 1 as @a[tag=drankInvis] unless entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run attribute @s armor modifier remove 63100992-0eb1-11ee-be56-32342342342
-execute if score bed6 AC_functions matches 1 as @a[tag=drankInvis] unless entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run function ac:games/bed/give-armor
-execute if score bed6 AC_functions matches 1 as @a[tag=drankInvis] unless entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run tag @s remove drankInvis
-execute if score bed6 AC_functions matches 1 run scoreboard players reset @a AC_bedDamage
-execute if score bed6 AC_functions matches 1 run scoreboard players reset @a AC_bedInvisGone
+execute as @a[tag=!drankInvis] if entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run function ac:games/bed/invis
+execute as @a[tag=InGame] if score @s AC_bedDamage matches 1.. store success score @s AC_bedInvisGone run effect clear @s invisibility
+execute as @a[tag=InGame] if score @s AC_bedInvisGone matches 1.. if score lang AC_lang matches 0 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"Poniosłeś obrażenia i straciłeś swoją niewidzialność!","color":"red","bold":false}]
+execute as @a[tag=InGame] if score @s AC_bedInvisGone matches 1.. if score lang AC_lang matches 1 run tellraw @s [{"text":"[BED] ","bold":true,"color":"dark_green"},{"text":"You took damage and lost your invisibility!","color":"red","bold":false}]
+execute as @a[tag=drankInvis] unless entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run attribute @s armor modifier remove 63100992-0eb1-11ee-be56-32342342342
+execute as @a[tag=drankInvis] unless entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run function ac:games/bed/give-armor
+execute as @a[tag=drankInvis] unless entity @s[nbt={active_effects:[{id:"minecraft:invisibility"}]}] run tag @s remove drankInvis
+scoreboard players reset @a AC_bedDamage
+scoreboard players reset @a AC_bedInvisGone
 
-execute if score bed6 AC_functions matches 1 run clear @a[tag=InGame] glass_bottle
+clear @a[tag=InGame] glass_bottle
 
 execute if score bed AC_time matches 1..35500 if score yellow AC_bedPlayersLeft matches 0 if score blue AC_bedPlayersLeft matches 0 if score green AC_bedPlayersLeft matches 0 if score orange AC_bedPlayersLeft matches 0 if score cyan AC_bedPlayersLeft matches 0 if score purple AC_bedPlayersLeft matches 0 if score gray AC_bedPlayersLeft matches 0 run function ac:games/bed/end-red
 execute if score bed AC_time matches 1..35500 if score red AC_bedPlayersLeft matches 0 if score blue AC_bedPlayersLeft matches 0 if score green AC_bedPlayersLeft matches 0 if score orange AC_bedPlayersLeft matches 0 if score cyan AC_bedPlayersLeft matches 0 if score purple AC_bedPlayersLeft matches 0 if score gray AC_bedPlayersLeft matches 0 run function ac:games/bed/end-yellow

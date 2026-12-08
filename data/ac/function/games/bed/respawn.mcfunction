@@ -2,8 +2,8 @@ gamemode adventure
 clear @s
 
 scoreboard players set @a AC_bedSword 0
-execute if score @s AC_bedPickaxe matches 1.. run scoreboard players remove @s AC_bedPickaxe 1
-execute if score @s AC_bedAxe matches 1.. run scoreboard players remove @s AC_bedAxe 1
+execute if score @s AC_bedPickaxe matches 2.. run scoreboard players remove @s AC_bedPickaxe 1
+execute if score @s AC_bedAxe matches 2.. run scoreboard players remove @s AC_bedAxe 1
 
 # daj itemki
 execute if score red-sharpness AC_bedTeamUpgrades matches 0 run item replace entity @s[team=ac_bedRed] hotbar.0 with wooden_sword[unbreakable={},custom_data={bed_tool:1},can_break={blocks:["red_bed","yellow_bed","lime_bed","blue_bed","orange_bed","cyan_bed","purple_bed","gray_bed","red_wool","yellow_wool","lime_wool","blue_wool","orange_wool","cyan_wool","purple_wool","gray_wool","end_stone","oak_planks","ancient_debris","obsidian","red_terracotta","yellow_terracotta","lime_terracotta","blue_terracotta","orange_terracotta","cyan_terracotta","purple_terracotta","gray_terracotta","ladder"]}]
