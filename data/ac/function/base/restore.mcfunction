@@ -248,6 +248,7 @@ scoreboard objectives add AC_bedHowManySwords dummy
 scoreboard objectives add AC_bedArmor dummy
 scoreboard objectives add AC_bedTeamUpgrades dummy
 scoreboard objectives add AC_bedBaseGenControl dummy
+scoreboard objectives add AC_bedGenControl dummy
 scoreboard objectives add AC_bedPocketCastle dummy
 scoreboard objectives add AC_bedPocketCastleDirection dummy
 scoreboard objectives add AC_bedUsedPocketCastle minecraft.used:minecraft.bat_spawn_egg
@@ -576,6 +577,7 @@ bossbar set ac_mzg name [{"text":"Maze Games","color":"#8800ff","bold":true},{"t
 bossbar set ac_mzg color purple
 bossbar set ac_mzg max 24000
 bossbar set ac_mzg style notched_20
+scoreboard objectives add AC_mzgVillagerLoot dummy
 scoreboard objectives add AC_mzgRankedKillCount dummy
 bossbar add ac_omc ac_omc
 bossbar set ac_omc name [{"text":"One-Minute Craft","color":"light_purple","bold":true},{"text":" - Czas do końca rundy","color":"dark_purple","bold":false}]
