@@ -902,9 +902,9 @@ bossbar set ac_arb-l name [{"text":"Arrow Barrage Legacy","color":"white","bold"
 bossbar set ac_arb-l color white
 bossbar set ac_arb-l max 6000
 bossbar set ac_arb-l style notched_10
-scoreboard objectives add ac_arb-lDeathCheck deathCount
-scoreboard objectives add ac_arb-lAttack dummy
-scoreboard objectives add ac_arb-lArrow dummy
+scoreboard objectives add AC_arb-lDeathCheck deathCount
+scoreboard objectives add AC_arb-lAttack dummy
+scoreboard objectives add AC_arb-lArrow dummy
 
 bossbar add ac_hhh-l ac_hhh-l
 bossbar set ac_hhh-l name [{"text":"Hoe Hoe Hoe","color":"white","bold":true},{"text":" - Czas do końca gry","color":"gray","bold":false}]

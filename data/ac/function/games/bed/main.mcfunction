@@ -112,7 +112,7 @@ execute if score bed AC_time matches 6000 if score bed AC_chosenMap matches 2 ru
 
 execute if score bed AC_time matches 1..36000 run function ac:games/bed/timers
 execute if score bed AC_time matches 1..36000 run function ac:games/bed/team-specific-functions
-execute if score bed AC_time matches 1..36000 run function ac:games/bed/destruction-check
+execute if score bed AC_time matches 1..36000 as @a[tag=InGame] run function ac:games/bed/destruction-check
 
 execute as @e[type=item_display,tag=bedBaseGenRed] unless score red AC_bedPlayersLeft matches 0 run function ac:games/bed/base-gen-red
 execute as @e[type=item_display,tag=bedBaseGenYellow] unless score yellow AC_bedPlayersLeft matches 0 run function ac:games/bed/base-gen-yellow
