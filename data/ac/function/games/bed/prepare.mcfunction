@@ -87,49 +87,23 @@ scoreboard players set cyan-trap-slot3 AC_bedTeamUpgrades 0
 scoreboard players set purple-trap-slot3 AC_bedTeamUpgrades 0
 scoreboard players set gray-trap-slot3 AC_bedTeamUpgrades 0
 
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace red_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace lime_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace yellow_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace blue_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace orange_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace cyan_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace purple_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace gray_wool
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace red_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace lime_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace yellow_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace blue_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace orange_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace cyan_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace purple_terracotta
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace gray_terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace ladder
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace #wool
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace #terracotta
+execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace #beds
 execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace oak_planks
 execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace end_stone
 execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace ancient_debris
 execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace obsidian
-execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace ladder
 
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace red_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace lime_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace yellow_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace blue_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace orange_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace cyan_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace purple_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace gray_wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace red_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace lime_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace yellow_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace blue_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace orange_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace cyan_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace purple_terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace gray_terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ladder
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace beds
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace oak_planks
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace end_stone
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ancient_debris
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace obsidian
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ladder
 
 tag @a remove smoerc
 tag @a remove bedDeathCooldown
@@ -164,51 +138,51 @@ scoreboard players set @a AC_bedAxe 0
 scoreboard players set @a AC_bedShears 0
 scoreboard players set @a AC_bedArmor 0
 
-execute if score bed AC_chosenMap matches 1 run setblock 1018 34 1943 red_bed[part=foot,facing=north]
-execute if score bed AC_chosenMap matches 1 run setblock 1018 34 1942 red_bed[part=head,facing=north]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 1 run setblock 1018 34 1943 red_bed[part=foot,facing=north]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 1 run setblock 1018 34 1942 red_bed[part=head,facing=north]
 
-execute if score bed AC_chosenMap matches 1 run setblock 1057 34 1982 lime_bed[part=foot,facing=east]
-execute if score bed AC_chosenMap matches 1 run setblock 1058 34 1982 lime_bed[part=head,facing=east]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 1 run setblock 1057 34 1982 lime_bed[part=foot,facing=east]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 1 run setblock 1058 34 1982 lime_bed[part=head,facing=east]
 
-execute if score bed AC_chosenMap matches 1 run setblock 1057 34 2018 yellow_bed[part=foot,facing=east]
-execute if score bed AC_chosenMap matches 1 run setblock 1058 34 2018 yellow_bed[part=head,facing=east]
+execute if score IGOverall AC_playercount matches 5.. if score bed AC_chosenMap matches 1 run setblock 1057 34 2018 yellow_bed[part=foot,facing=east]
+execute if score IGOverall AC_playercount matches 5.. if score bed AC_chosenMap matches 1 run setblock 1058 34 2018 yellow_bed[part=head,facing=east]
 
-execute if score bed AC_chosenMap matches 1 run setblock 1018 34 2057 blue_bed[part=foot,facing=south]
-execute if score bed AC_chosenMap matches 1 run setblock 1018 34 2058 blue_bed[part=head,facing=south]
+execute if score IGOverall AC_playercount matches 7.. if score bed AC_chosenMap matches 1 run setblock 1018 34 2057 blue_bed[part=foot,facing=south]
+execute if score IGOverall AC_playercount matches 7.. if score bed AC_chosenMap matches 1 run setblock 1018 34 2058 blue_bed[part=head,facing=south]
 
-execute if score bed AC_chosenMap matches 1 run setblock 982 34 2057 orange_bed[part=foot,facing=south]
-execute if score bed AC_chosenMap matches 1 run setblock 982 34 2058 orange_bed[part=head,facing=south]
+execute if score IGOverall AC_playercount matches 9.. if score bed AC_chosenMap matches 1 run setblock 982 34 2057 orange_bed[part=foot,facing=south]
+execute if score IGOverall AC_playercount matches 9.. if score bed AC_chosenMap matches 1 run setblock 982 34 2058 orange_bed[part=head,facing=south]
 
-execute if score bed AC_chosenMap matches 1 run setblock 943 34 2018 cyan_bed[part=foot,facing=west]
-execute if score bed AC_chosenMap matches 1 run setblock 942 34 2018 cyan_bed[part=head,facing=west]
+execute if score IGOverall AC_playercount matches 11.. if score bed AC_chosenMap matches 1 run setblock 943 34 2018 cyan_bed[part=foot,facing=west]
+execute if score IGOverall AC_playercount matches 11.. if score bed AC_chosenMap matches 1 run setblock 942 34 2018 cyan_bed[part=head,facing=west]
 
-execute if score bed AC_chosenMap matches 1 run setblock 943 34 1982 purple_bed[part=foot,facing=west]
-execute if score bed AC_chosenMap matches 1 run setblock 942 34 1982 purple_bed[part=head,facing=west]
+execute if score IGOverall AC_playercount matches 13.. if score bed AC_chosenMap matches 1 run setblock 943 34 1982 purple_bed[part=foot,facing=west]
+execute if score IGOverall AC_playercount matches 13.. if score bed AC_chosenMap matches 1 run setblock 942 34 1982 purple_bed[part=head,facing=west]
 
-execute if score bed AC_chosenMap matches 1 run setblock 982 34 1943 gray_bed[part=foot,facing=north]
-execute if score bed AC_chosenMap matches 1 run setblock 982 34 1942 gray_bed[part=head,facing=north]
+execute if score IGOverall AC_playercount matches 15.. if score bed AC_chosenMap matches 1 run setblock 982 34 1943 gray_bed[part=foot,facing=north]
+execute if score IGOverall AC_playercount matches 15.. if score bed AC_chosenMap matches 1 run setblock 982 34 1942 gray_bed[part=head,facing=north]
 
 
-execute if score bed AC_chosenMap matches 2 run setblock 381 48 -2052 red_bed[part=foot,facing=west]
-execute if score bed AC_chosenMap matches 2 run setblock 380 48 -2052 red_bed[part=head,facing=west]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 2 run setblock 381 48 -2052 red_bed[part=foot,facing=west]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 2 run setblock 380 48 -2052 red_bed[part=head,facing=west]
 
-execute if score bed AC_chosenMap matches 2 run setblock 445 48 -2111 lime_bed[part=foot,facing=north]
-execute if score bed AC_chosenMap matches 2 run setblock 445 48 -2112 lime_bed[part=head,facing=north]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 2 run setblock 445 48 -2111 lime_bed[part=foot,facing=north]
+execute if score IGOverall AC_playercount matches 4.. if score bed AC_chosenMap matches 2 run setblock 445 48 -2112 lime_bed[part=head,facing=north]
 
-execute if score bed AC_chosenMap matches 2 run setblock 550 48 -2111 yellow_bed[part=foot,facing=north]
-execute if score bed AC_chosenMap matches 2 run setblock 550 48 -2112 yellow_bed[part=head,facing=north]
+execute if score IGOverall AC_playercount matches 5.. if score bed AC_chosenMap matches 2 run setblock 550 48 -2111 yellow_bed[part=foot,facing=north]
+execute if score IGOverall AC_playercount matches 5.. if score bed AC_chosenMap matches 2 run setblock 550 48 -2112 yellow_bed[part=head,facing=north]
 
-execute if score bed AC_chosenMap matches 2 run setblock 618 48 -2052 blue_bed[part=foot,facing=east]
-execute if score bed AC_chosenMap matches 2 run setblock 619 48 -2052 blue_bed[part=head,facing=east]
+execute if score IGOverall AC_playercount matches 7.. if score bed AC_chosenMap matches 2 run setblock 618 48 -2052 blue_bed[part=foot,facing=east]
+execute if score IGOverall AC_playercount matches 7.. if score bed AC_chosenMap matches 2 run setblock 619 48 -2052 blue_bed[part=head,facing=east]
 
-execute if score bed AC_chosenMap matches 2 run setblock 618 48 -1947 orange_bed[part=foot,facing=east]
-execute if score bed AC_chosenMap matches 2 run setblock 619 48 -1947 orange_bed[part=head,facing=east]
+execute if score IGOverall AC_playercount matches 9.. if score bed AC_chosenMap matches 2 run setblock 618 48 -1947 orange_bed[part=foot,facing=east]
+execute if score IGOverall AC_playercount matches 9.. if score bed AC_chosenMap matches 2 run setblock 619 48 -1947 orange_bed[part=head,facing=east]
 
-execute if score bed AC_chosenMap matches 2 run setblock 550 48 -1880 cyan_bed[part=foot,facing=south]
-execute if score bed AC_chosenMap matches 2 run setblock 550 48 -1879 cyan_bed[part=head,facing=south]
+execute if score IGOverall AC_playercount matches 11.. if score bed AC_chosenMap matches 2 run setblock 550 48 -1880 cyan_bed[part=foot,facing=south]
+execute if score IGOverall AC_playercount matches 11.. if score bed AC_chosenMap matches 2 run setblock 550 48 -1879 cyan_bed[part=head,facing=south]
 
-execute if score bed AC_chosenMap matches 2 run setblock 445 48 -1880 purple_bed[part=foot,facing=south]
-execute if score bed AC_chosenMap matches 2 run setblock 445 48 -1879 purple_bed[part=head,facing=south]
+execute if score IGOverall AC_playercount matches 13.. if score bed AC_chosenMap matches 2 run setblock 445 48 -1880 purple_bed[part=foot,facing=south]
+execute if score IGOverall AC_playercount matches 13.. if score bed AC_chosenMap matches 2 run setblock 445 48 -1879 purple_bed[part=head,facing=south]
 
-execute if score bed AC_chosenMap matches 2 run setblock 381 48 -1947 gray_bed[part=foot,facing=west]
-execute if score bed AC_chosenMap matches 2 run setblock 380 48 -1947 gray_bed[part=head,facing=west]
+execute if score IGOverall AC_playercount matches 15.. if score bed AC_chosenMap matches 2 run setblock 381 48 -1947 gray_bed[part=foot,facing=west]
+execute if score IGOverall AC_playercount matches 15.. if score bed AC_chosenMap matches 2 run setblock 380 48 -1947 gray_bed[part=head,facing=west]

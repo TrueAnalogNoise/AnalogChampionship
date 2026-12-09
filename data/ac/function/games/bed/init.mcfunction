@@ -27,14 +27,23 @@ scoreboard players set trapCyan AC_bedTimer 0
 scoreboard players set trapPurple AC_bedTimer 0
 scoreboard players set trapGray AC_bedTimer 0
 gamerule fall_damage true
-scoreboard players set red AC_bedTeamEliminationCheck 0
-scoreboard players set yellow AC_bedTeamEliminationCheck 0
-scoreboard players set green AC_bedTeamEliminationCheck 0
-scoreboard players set blue AC_bedTeamEliminationCheck 0
-scoreboard players set orange AC_bedTeamEliminationCheck 0
-scoreboard players set cyan AC_bedTeamEliminationCheck 0
-scoreboard players set purple AC_bedTeamEliminationCheck 0
-scoreboard players set gray AC_bedTeamEliminationCheck 0
+
+scoreboard players set red AC_bedTeamEliminationCheck 1
+scoreboard players set yellow AC_bedTeamEliminationCheck 1
+scoreboard players set green AC_bedTeamEliminationCheck 1
+scoreboard players set blue AC_bedTeamEliminationCheck 1
+scoreboard players set orange AC_bedTeamEliminationCheck 1
+scoreboard players set cyan AC_bedTeamEliminationCheck 1
+scoreboard players set purple AC_bedTeamEliminationCheck 1
+scoreboard players set gray AC_bedTeamEliminationCheck 1
+execute if score IGOverall AC_playercount matches 4.. run scoreboard players set red AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 4.. run scoreboard players set yellow AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 5.. run scoreboard players set green AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 7.. run scoreboard players set blue AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 9.. run scoreboard players set orange AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 11.. run scoreboard players set cyan AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 13.. run scoreboard players set purple AC_bedTeamEliminationCheck 0
+execute if score IGOverall AC_playercount matches 15.. run scoreboard players set gray AC_bedTeamEliminationCheck 0
 scoreboard players reset @a AC_bedDamage
 scoreboard players reset @a AC_bedInvisGone
 scoreboard players reset @a AC_bedDeathCheck
