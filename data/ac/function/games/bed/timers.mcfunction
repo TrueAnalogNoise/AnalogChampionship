@@ -14,9 +14,9 @@ execute if score gen AC_bedTimer matches 120.. run scoreboard players set gen AC
 execute if score regen AC_bedTimer matches 4 run effect give @a[tag=InGame] regeneration 1 2 true
 execute if score regen AC_bedTimer matches 4 run scoreboard players set regen AC_bedTimer 0
 
-execute as @e[tag=emeraldGen] at @s store result score @s AC_bedGenControl if entity @e[distance=..5,type=item,tag=genEmerald]
-execute as @e[tag=diamondGen] at @s store result score @s AC_bedGenControl if entity @e[distance=..5,type=item,tag=genDiamond]
-execute as @e[tag=netheriteGen] at @s store result score @s AC_bedGenControl if entity @e[distance=..5,type=item,tag=genNetherite]
+execute as @e[tag=emeraldGen] at @s store result score @s AC_bedGenControl run data get entity @n[type=item,tag=genEmerald] Item.count
+execute as @e[tag=diamondGen] at @s store result score @s AC_bedGenControl run data get entity @n[type=item,tag=genDiamond] Item.count
+execute as @e[tag=netheriteGen] at @s store result score @s AC_bedGenControl run data get entity @n[type=item,tag=genNetherite] Item.count
 
 execute as @e[tag=emeraldGen] at @s if score emeraldgen AC_bedTimer matches 0 unless score @s AC_bedGenControl matches 4.. run particle minecraft:block{block_state:{id:"minecraft:emerald_block"}} ~ ~ ~ 0.1 0.1 0.1 1 25 force
 execute as @e[tag=emeraldGen] at @s if score emeraldgen AC_bedTimer matches 0 unless score @s AC_bedGenControl matches 4.. run summon item ~ ~ ~ {Tags:["genEmerald"],Item:{id:"minecraft:emerald",count:1,components:{custom_data:{bed_currency:1}}},Age:-12000}

@@ -1,4 +1,4 @@
-$place jigsaw ac:mzg/spawn minecraft:empty 11 $(x) 50 $(z)
+$place jigsaw ac:mzg/spawn minecraft:empty 12 $(x) 50 $(z)
 
 execute as @e[type=villager,tag=mzgVillager] run function ac:games/mzg/villager-loot-copper
 execute as @e[type=villager,tag=mzgVillager] run function ac:games/mzg/villager-loot-iron

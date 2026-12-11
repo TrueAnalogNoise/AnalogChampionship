@@ -97,9 +97,9 @@ execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 ai
 execute if score bed AC_chosenMap matches 1 run fill 917 23 1917 1083 63 2083 air replace obsidian
 
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ladder
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace wool
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace terracotta
-execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace beds
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace #wool
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace #terracotta
+execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace #beds
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace oak_planks
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace end_stone
 execute if score bed AC_chosenMap matches 2 run fill 669 43 -1831 331 85 -2169 air replace ancient_debris
@@ -111,23 +111,23 @@ tag @a remove bedDestroyed
 tag @a remove bedDead
 
 item fill entity @a[tag=InGame] enderchest.* with air
-execute if score bed AC_chosenMap matches 1 run data merge block 1021 37 1936 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 1064 37 1985 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 1064 37 2021 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 1015 37 2064 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 979 37 2064 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 936 37 2015 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 936 37 1979 {Items:[{}]}
-execute if score bed AC_chosenMap matches 1 run data merge block 985 37 1936 {Items:[{}]}
+execute if score bed AC_chosenMap matches 1 run data modify block 1021 37 1936 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 1064 37 1985 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 1064 37 2021 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 1015 37 2064 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 979 37 2064 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 936 37 2015 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 936 37 1979 Items set value []
+execute if score bed AC_chosenMap matches 1 run data modify block 985 37 1936 Items set value []
 
-execute if score bed AC_chosenMap matches 2 run data merge block 366 48 -2055 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 448 48 -2126 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 553 48 -2126 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 633 48 -2049 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 633 48 -1944 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 547 48 -1865 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 442 48 -1865 {Items:[{}]}
-execute if score bed AC_chosenMap matches 2 run data merge block 366 48 -1950 {Items:[{}]}
+execute if score bed AC_chosenMap matches 2 run data modify block 366 48 -2055 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 448 48 -2126 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 553 48 -2126 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 633 48 -2049 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 633 48 -1944 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 547 48 -1865 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 442 48 -1865 Items set value []
+execute if score bed AC_chosenMap matches 2 run data modify block 366 48 -1950 Items set value []
 
 execute if score bed AC_chosenMap matches 1 run spawnpoint @a 1000 75 2000
 execute if score bed AC_chosenMap matches 2 run spawnpoint @a 500 95 -2000
